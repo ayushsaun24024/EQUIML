@@ -35,6 +35,14 @@ We're dealing with **serious scale** here :
 
 **Total**: ~8M records of OHLCV (Open, High, Low, Close, Volume) data 
 
+### 📥 Dataset Access
+
+The full dataset is available on Kaggle:
+
+🔗 **[EQUIML Dataset](https://www.kaggle.com/datasets/manognap2505/equiml)**
+
+Download and place it in your working directory to reproduce the analysis.
+
 ### Data Quality
 - **Zero missing values** in the raw dataset 
 - After preprocessing: **5.29M synchronized timestamps** across all companies 
